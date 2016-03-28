@@ -5,3 +5,7 @@
 > Courbes elliptique
 
     https://fr.wikipedia.org/wiki/Courbe_elliptique
+
+#Liens divers sur les applications et la Blockchain
+
+    http://internetactu.blog.lemonde.fr/2016/02/20/le-vertigineux-avenir-des-echanges-executables/
