@@ -4,7 +4,7 @@ http://www.miximum.fr/blog/tout-savoir-sur-les-adresses-bitcoin/
 
 > Courbes elliptique
 
-    https://fr.wikipedia.org/wiki/Courbe_elliptique
+https://fr.wikipedia.org/wiki/Courbe_elliptique
 
 #Liens divers sur les applications et la Blockchain
 
