@@ -1,6 +1,6 @@
 #Gestion des clés et des adresses
 
-    http://www.miximum.fr/blog/tout-savoir-sur-les-adresses-bitcoin/
+http://www.miximum.fr/blog/tout-savoir-sur-les-adresses-bitcoin/
 
 > Courbes elliptique
 
@@ -8,4 +8,4 @@
 
 #Liens divers sur les applications et la Blockchain
 
-    http://internetactu.blog.lemonde.fr/2016/02/20/le-vertigineux-avenir-des-echanges-executables/
+http://internetactu.blog.lemonde.fr/2016/02/20/le-vertigineux-avenir-des-echanges-executables/
