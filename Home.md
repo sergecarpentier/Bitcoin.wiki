@@ -10,3 +10,4 @@ https://fr.wikipedia.org/wiki/Courbe_elliptique
 
 http://internetactu.blog.lemonde.fr/2016/02/20/le-vertigineux-avenir-des-echanges-executables/
 http://www.finyear.com/attachment/648901/
+https://www.evry.com/globalassets/insight/bank2020/bank-2020---blockchain-powering-the-internet-of-value---whitepaper.pdf
